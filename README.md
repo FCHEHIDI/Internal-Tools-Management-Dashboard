@@ -318,6 +318,7 @@ Le projet suit un workflow Git professionnel avec deux branches principales :
 - [VS Code](https://code.visualstudio.com/)
 - [ESLint](https://eslint.org/)
 - [GitHub Actions](https://docs.github.com/en/actions)
+- [ReMynd](https://remyndai.com) - Application de bureau macOS qui donne à votre ordinateur une mémoire photographique locale pour vous et vos agents IA. Capture les fenêtres actives et transcrit l'audio localement sur votre Mac, stocké sur votre ordinateur par défaut.
 
 ## 📝 Licence
 
